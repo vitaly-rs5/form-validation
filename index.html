@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Validation</title>
+  <!-- Иконки Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cloudflare.com"
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Левая часть с картинкой -->
+    <div class="content">
+      <div class="logo">
+        <h2 style="color: white;">BrandLogo</h2>
+      </div>
+
+      <div class="image">
+        <img src="illustration.svg" alt="Illustration" />
+      </div>
+
+      <div class="text">
+        Start for free & get <br />
+        attractive offers today !
+      </div>
+    </div>
+
+    <!-- Правая часть с формой -->
+    <form id="form">
+      <div class="title">Get Started</div>
+
+      <!-- Поле 1: User Name -->
+      <div>
+        <label for="username">User Name</label>
+        <i class="fas fa-user"></i>
+        <input type="text" name="username" id="username" placeholder="Joy Shaheb" />
+        <i class="fas fa-exclamation-circle failure-icon"></i>
+        <i class="far fa-check-circle success-icon"></i>
+        <div class="error"></div>
+      </div>
+
+      <!-- Поле 2: Email -->
+      <div>
+        <label for="email">Email</label>
+        <i class="far fa-envelope"></i>
+        <input type="email" name="email" id="email" placeholder="abc@gmail.com" />
+        <i class="fas fa-exclamation-circle failure-icon"></i>
+        <i class="far fa-check-circle success-icon"></i>
+        <div class="error"></div>
+      </div>
+
+      <!-- Поле 3: Password -->
+      <div>
+        <label for="password">Password</label>
+        <i class="fas fa-lock"></i>
+        <input type="password" name="password" id="password" placeholder="Password here" />
+        <i class="fas fa-exclamation-circle failure-icon"></i>
+        <i class="far fa-check-circle success-icon"></i>
+        <div class="error"></div>
+      </div>
+
+      <!-- Задание 1: Подсказки сложности пароля -->
+      <div id="message">
+        <h4>Password must contain the following:</h4>
+        <p id="letter" class="invalid">A <b>lowercase</b> letter</p>
+        <p id="capital" class="invalid">A <b>capital (uppercase)</b> letter</p>
+        <p id="number" class="invalid">A <b>number</b></p>
+        <p id="length" class="invalid">Minimum <b>8 characters</b></p>
+      </div>
+
+      <!-- Задание 2: Confirm Password -->
+      <div>
+        <label for="confirm-password">Confirm Password</label>
+        <i class="fas fa-lock"></i>
+        <input type="password" name="confirm-password" id="confirm-password" placeholder="Confirm password" />
+        <i class="fas fa-exclamation-circle failure-icon"></i>
+        <i class="far fa-check-circle success-icon"></i>
+        <div class="error"></div>
+      </div>
+
+      <!-- Кнопка отправки формы -->
+      <button id="btn" type="submit">Submit</button>
+
+      <!-- Задание 3: Кнопка отправки на почту -->
+      <button type="button" class="mail-btn" onclick="sendMail()">Send</button>
+    </form>
+  </div>
+
+  <script src="main.js"></script>
+  <script src="Mail.js"></script>
+</body>
+</html>

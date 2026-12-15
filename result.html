@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration Result</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: #fff;
+      padding: 35px 45px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      max-width: 420px;
+      width: 100%;
+    }
+    h2 {
+      color: #f2796e;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 16px;
+      margin-bottom: 12px;
+      color: #333;
+    }
+    button {
+      margin-top: 15px;
+      width: 100%;
+      height: 42px;
+      background-color: #f2796e;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Registration Data</h2>
+    <p><b>User Name:</b> <span id="res-username"></span></p>
+    <p><b>Email:</b> <span id="res-email"></span></p>
+    <p><b>Password:</b> <span id="res-password"></span></p>
+    <button onclick="window.location.href='index.html'">Back to Form</button>
+  </div>
+
+  <script>
+    document.getElementById("res-username").textContent =
+      localStorage.getItem("savedUsername") || "Не указано";
+    document.getElementById("res-email").textContent =
+      localStorage.getItem("savedEmail") || "Не указано";
+    document.getElementById("res-password").textContent =
+      localStorage.getItem("savedPassword") || "Не указано";
+  </script>
+</body>
+</html>
